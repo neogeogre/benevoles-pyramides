@@ -16,7 +16,7 @@
 </script>
 
 <svelte:head>
-    <title>Bénévoles 💃 La Spéciale 3</title>
+    <title>Bénévoles 💃 Les Pyramides</title>
     <link
         href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800;900&display=swap"
         rel="stylesheet"

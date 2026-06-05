@@ -7,7 +7,7 @@
             duration: '2h de bénévolat',
             perks: [
                 'Boissons softs offertes pendant le service',
-                '2 soft soirée',
+                '2 softs soirée',
                 '1 cocktail soirée',
                 '1 collation (installation rangement)',
             ],
@@ -17,8 +17,8 @@
             duration: '4h de bénévolat',
             perks: [
                 'Boissons softs offertes pendant le service',
-                '2 soft soirée',
-                '2 cocktail soirée',
+                '2 softs soirée',
+                '2 cocktails soirée',
                 '1 collation (installation rangement)',
                 '1 repas (installation rangement)',
             ],

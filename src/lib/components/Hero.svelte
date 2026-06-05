@@ -44,7 +44,7 @@
     <img
         src="https://image.noelshack.com/fichiers/2026/18/5/1777586883-lespyramides-2026-insta-instagram-post.jpg"
         class="logo-img artists"
-        alt="LaSpeciale3 artists"
+        alt="LesPyramides artists"
     />
     <div class="hero-badges">
         {#each badges as b}

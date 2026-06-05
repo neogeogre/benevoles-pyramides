@@ -10,7 +10,7 @@
             </div>
             <div class="text">
                 "En soumettant ce formulaire, je m'engage à honorer mon rôle de bénévole lors
-                du Festival La Spéciale 3. Je comprends que Salsamas compte sur ma présence
+                du Festival Les Pyramides. Je comprends que Salsamas compte sur ma présence
                 et ma fiabilité pour que l'événement se déroule dans les meilleures
                 conditions."
             </div>

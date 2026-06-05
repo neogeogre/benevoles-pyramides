@@ -13,7 +13,7 @@
     <h2><span>Merci beaucoup !</span></h2>
     <p class="lead">
         Ta candidature est enregistrée ! On te recontacte très vite. Merci de donner de ton
-        énergie pour La Spéciale 3 !
+        énergie pour Les Pyramides !
     </p>
     <p class="lead">
         Tu peux rejoindre le groupe WhatsApp des bénévoles via ce lien:

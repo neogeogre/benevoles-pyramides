@@ -90,7 +90,7 @@
             onclick={addAvailability}
             aria-label="Ajouter cette disponibilité"
         >
-            +
+            ajouter
         </button>
     </div>
 
@@ -174,13 +174,13 @@
         font-weight: 700;
     }
     .add-btn {
-        width: 42px;
+        padding: 0 18px;
         height: 42px;
         border: none;
         border-radius: 10px;
         background: #4f46e5;
         color: #fff;
-        font-size: 24px;
+        font-size: 16px;
         font-weight: 900;
         font-family: 'Fredoka One', cursive;
         cursor: pointer;

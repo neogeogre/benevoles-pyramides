@@ -21,8 +21,8 @@ export async function submitForm(): Promise<void> {
             },
             body: JSON.stringify({
                 access_key: WEB3FORMS_ACCESS_KEY,
-                subject: 'nouveau bénévole: La Spéciale 3',
-                from_name: 'La-Speciale-3-form',
+                subject: 'nouveau bénévole: Les Pyramides',
+                from_name: 'Les-Pyramides-form',
                 prenom: recap.prenom,
                 tel: recap.tel,
                 availabilities: JSON.stringify(recap.availabilities, null, 2),
