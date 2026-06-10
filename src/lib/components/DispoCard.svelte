@@ -53,6 +53,7 @@
     <div class="hint">
         Sélectionne un ou plusieurs créneau horaire, avec le role que tu péfèrerais avoir.
         Nous allons tenter de respecter tes choix autant que possible.
+        Il nous manque beaucoup de monde au rangement.
     </div>
     <div
         class="availability-composer"
