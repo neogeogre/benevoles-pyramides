@@ -34,6 +34,17 @@
             formState.composer.moment = availableMoments[0];
         }
     });
+
+    const availableRoles = $derived(
+        formState.composer.moment === 'matin'
+            ? ROLES.filter((r) => r.value === 'Mise en place')
+            : ROLES,
+    );
+    $effect(() => {
+        if (!availableRoles.some((r) => r.value === formState.composer.role)) {
+            formState.composer.role = availableRoles[0].value;
+        }
+    });
 </script>
 
 <div class="card">
@@ -79,7 +90,7 @@
         <label class="composer-field">
             <span class="composer-label">Rôle</span>
             <select bind:value={formState.composer.role}>
-                {#each ROLES as r}
+                {#each availableRoles as r}
                     <option value={r.value}>{r.label}</option>
                 {/each}
             </select>

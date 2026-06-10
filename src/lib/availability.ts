@@ -8,7 +8,7 @@ export interface Role {
 
 export const DAYS: string[] = ['Vendredi', 'Samedi'];
 
-export const MOMENTS: string[] = ['matin', 'après-midi', 'soirée'];
+export const MOMENTS: string[] = ['matin', 'soirée'];
 
 export const DURATIONS: string[] = ['2h', '4h'];
 
