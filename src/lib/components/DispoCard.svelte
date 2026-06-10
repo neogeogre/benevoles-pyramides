@@ -38,7 +38,7 @@
     const availableRoles = $derived(
         formState.composer.moment === 'matin'
             ? ROLES.filter((r) => r.value === 'Mise en place')
-            : ROLES,
+            : ROLES.filter((r) => r.value !== 'Mise en place'),
     );
     $effect(() => {
         if (!availableRoles.some((r) => r.value === formState.composer.role)) {
